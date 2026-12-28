@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Untuk Iffah Hurriyah 💌</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+:root{--rose:#e85d82;--wine:#7d2948;--ink:#49313d;--muted:#8c6878}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:'DM Sans',sans-serif;color:var(--ink);background:linear-gradient(145deg,#fff2f5,#ffe1e9 48%,#f9eaff);overflow-x:hidden}
+.glow{position:fixed;width:270px;height:270px;border-radius:50%;filter:blur(65px);opacity:.5;pointer-events:none}.g1{background:#ffb5c9;top:-90px;left:-70px}.g2{background:#d9b6ff;right:-100px;bottom:-90px}
+main{position:relative;min-height:100vh;display:grid;place-items:center;padding:28px 16px}
+.card{width:min(100%,490px);padding:34px 27px 27px;text-align:center;border:1px solid #ffffffc9;border-radius:30px;background:#ffffffd9;box-shadow:0 24px 80px #8e3c5b24;backdrop-filter:blur(15px);animation:appear .8s ease both}
+@keyframes appear{from{opacity:0;transform:translateY(20px) scale(.98)}to{opacity:1;transform:none}}
+.envelope{font-size:48px;display:inline-block;animation:sway 2.5s ease-in-out infinite}@keyframes sway{50%{transform:rotate(7deg) translateY(-5px)}}
+.eyebrow{margin:13px auto 15px;display:inline-block;padding:8px 14px;border-radius:40px;background:#fff0f4;color:var(--wine);font-size:11px;font-weight:700;letter-spacing:.14em}
+h1{font:700 clamp(32px,8vw,42px)/1.12 'Playfair Display',serif;color:#71334d;margin:8px 0 13px}
+.intro{max-width:350px;margin:0 auto;color:var(--muted);font-size:15px;line-height:1.8}
+.line{height:1px;background:linear-gradient(90deg,transparent,#efb6c7,transparent);margin:24px 0}
+.question{font:600 23px/1.35 'Playfair Display',serif;color:#71334d;margin:0 auto 9px;max-width:350px}
+.signature{margin-top:20px;font-size:13px;color:#946176}.signature strong{color:#7d2948}
+.actions{display:flex;gap:11px;justify-content:center;flex-wrap:wrap;margin-top:25px}
+button{font:700 14px 'DM Sans';border:0;border-radius:15px;padding:14px 19px;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.yes{background:linear-gradient(135deg,#f27c9c,#d94d78);color:white;box-shadow:0 9px 22px #d94d7840}.yes:hover{transform:translateY(-3px)}
+.no{background:#fff0f4;color:#96536b;border:1px solid #f7d6e0}.no:hover{transform:translateY(-2px)}
+button:focus-visible{outline:3px solid #d98ba5;outline-offset:3px}
+#result{display:none;margin-top:22px;padding:19px 15px;border-radius:18px;background:#fff0f4;color:#7d3452;line-height:1.7;font-size:14px}
+#result .big{font-size:30px;display:block;margin-bottom:7px}
+.note{font-size:11px;color:#b08e9d;margin:22px 0 0}
+@media(max-width:380px){.card{padding:27px 19px}.actions{gap:8px}button{padding:13px 15px}}
+</style></head>
+<body><div class="glow g1"></div><div class="glow g2"></div>
+<main><section class="card">
+<div class="envelope">💌</div><div class="eyebrow">A LITTLE MESSAGE FOR YOU</div>
+<h1>Hai, <span>Iffah Hurriyah</span> ✨</h1>
+<p class="intro">Ada sesuatu yang pengen aku sampaikan. Mungkin sederhana, tapi aku tulis ini dengan tulus.</p>
+<div class="line"></div>
+<p class="question">Sejak kenal kamu, ada satu hal yang sering aku pikirkan…</p>
+<p class="intro" style="margin-top:12px">Gimana kalau kita coba saling mengenal lebih dekat, dan lihat ke mana cerita ini berjalan?</p>
+<div class="line"></div>
+<p class="question">Maukah kamu jadi seseorang yang spesial dalam ceritaku?</p>
+<p class="signature">Dengan tulus, <strong>Seseorang yang mengagumimu</strong> 🤍</p>
+<div class="actions"><button class="yes" onclick="respond(true)">Iya, boleh 💗</button><button class="no" onclick="respond(false)">Maaf, belum bisa</button></div>
+<div id="result" role="status" aria-live="polite"></div>
+<p class="note">Apa pun jawabanmu, aku akan tetap menghargainya. 🌷</p>
+</section></main>
+<script>
+for(let i=0;i<13;i++){let e=document.createElement('div');e.textContent=['♡','✦','♥'][i%3];e.style.cssText=`position:fixed;bottom:-40px;left:${Math.random()*100}%;color:#ed7898;opacity:.35;pointer-events:none;animation:rise ${9+Math.random()*10}s linear ${-Math.random()*15}s infinite;font-size:${13+Math.random()*19}px`;document.body.appendChild(e)}
+let style=document.createElement('style');style.textContent='@keyframes rise{to{transform:translateY(-115vh) rotate(30deg);opacity:0}}';document.head.appendChild(style);
+function respond(ok){let r=document.getElementById('result');r.style.display='block';r.innerHTML=ok?'<span class="big">🥹💖</span>Makasih sudah mau kasih kesempatan. Kita mulai pelan-pelan aja, ya. Aku pengen mengenal kamu lebih dekat.':'<span class="big">🌷</span>Makasih sudah jujur. Aku menghargai jawabanmu dan nggak akan memaksa. Semoga kita tetap baik-baik, ya.';document.querySelectorAll('.actions button').forEach(b=>{b.disabled=true;b.style.opacity='.65'})}
+</script></body></html>
